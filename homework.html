@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<!-- saved from url=(0029)http://127.0.0.1:5500/hw.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework</title>
+    <style>
+        body {
+            background-color: lightseagreen;
+        }
+
+        h1 {
+            font-size: largest;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            color: paleturquoise;
+            text-align: center;
+        }
+
+        p{
+            font-size: 15px;
+            color: darkred;
+            background-color: yellow;
+            border: 5px, darkgreen, solid;
+            border-radius: 18px;
+            border-style: dotted;
+            padding: 5px;
+        }
+
+        div {
+            font-size: 18px;
+            color: darkred;
+            background-color: lightgreen;
+            border: 5px, black, solid;
+            border-radius: 12px;
+            border-style: double;
+            padding: 5px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <h1>Virat Kohli</h1>
+    <p name="first">
+        Virat Kohli (born 5 November 1988) Hindi pronunciation: [ʋɪˈɾaːʈᵊ ˈkoːɦᵊliː] ⓘ is an Indian international
+        cricketer and the former captain of the Indian national cricket team. He is a right-handed batsman and an
+        occasional medium-fast bowler. He currently represents Royal Challengers Bengaluru in the IPL and Delhi in
+        domestic cricket. Kohli is widely regarded as one of the greatest batters of all time.[3] He also holds the
+        record for scoring the most centuries in ODI cricket and stands second in the list of most international
+        centuries scored, and is highest run-scorer in IPL. Kohli was a member of the Indian team that won the 2011
+        Cricket World Cup, 2013 ICC Champions Trophy, 2024 T20 World Cup and 2025 Champions Trophy. Further captained
+        India to win the ICC Test mace three consecutive times in 2017, 2018, and 2019.
+    </p>
+    <div>
+        In 2013, Kohli was ranked number one in the ICC rankings for ODI batsmen. In 2015, he achieved the summit of
+        T20I rankings. In 2018, he was ranked top Test batsman, making him the only Indian cricketer to hold the number
+        one spot in all three formats of the game. He is the first player to score 20,000 runs in a decade. In 2020, the
+        International Cricket Council named him the male cricketer of the decade.
+    </div>
+    <p style="color:darkblue;
+            background-color: pink;
+            font-size: 18px;
+            border: 5px,black,solid;
+            border-radius: 12px;
+            border-style:outset;">
+        Kohli has received many accolades for his performances in cricket. He won the ICC ODI Player of the Year award
+        four times in 2012, 2017, 2018, and 2023. He also won the Sir Garfield Sobers Trophy, given to the ICC Cricketer
+        of the Year, on two occasions, in 2017 and 2018 respectively. In 2018, he became the first player to win both
+        ICC ODI and Test Player of the Year awards in the same year. Also, he was named the Wisden Leading Cricketer in
+        the World for three consecutive years, from 2016 to 2018. At the national level, Kohli was honoured with the
+        Arjuna Award in 2013, the Padma Shri in 2017, and India's highest sporting honour, the Khel Ratna award, in
+        2018.
+    </p>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>
